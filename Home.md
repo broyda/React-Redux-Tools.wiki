@@ -23,6 +23,6 @@ const FilterLink = ({
     {...store.getState()}
 />
 ```
-mean being able to access state's **topmost nodes** like state.todos and state.visibilityFilter
+mean being able to access state's **topmost properties** like state.todos and state.visibilityFilter
 
 5. Creating pure presentation components help if you want to change the redux technology to something else, the presentation components need not be touched. Else, there would be changes in all files that has hooks to Redux.
