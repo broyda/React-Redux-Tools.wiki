@@ -16,5 +16,6 @@ https://www.youtube.com/watch?v=eUMbH6X_Adc
 Playlist  
  
 
-# IDE settings (Eslint and Prettier)  
+# Tools 
+Eslint and Prettier  
 https://www.youtube.com/watch?v=lHAeK8t94as
