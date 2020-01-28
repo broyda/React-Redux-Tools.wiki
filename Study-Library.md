@@ -17,5 +17,5 @@ Playlist
  
 
 # Tools 
-Eslint and Prettier  
+Eslint and Prettier in VSCode   
 https://www.youtube.com/watch?v=lHAeK8t94as
