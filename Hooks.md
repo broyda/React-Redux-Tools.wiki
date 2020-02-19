@@ -1,0 +1,1 @@
+You cannot call hooks within a for loop or conditional blocks.
